@@ -429,3 +429,21 @@ html{scroll-behavior:smooth}body:has(.hp-dark) section[id]{scroll-margin-top:92p
 @keyframes hp-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (max-width:640px){.hp-marquee-set{gap:44px;padding-right:44px}.hp-marquee-set img{max-height:40px}.hp-marquee-track{animation-duration:24s}}
 @media (prefers-reduced-motion:reduce){.hp-marquee{-webkit-mask-image:none;mask-image:none}.hp-marquee-track{animation:none;width:auto;justify-content:center}.hp-marquee-set{flex-wrap:wrap;justify-content:center;gap:24px 40px;padding:0}.hp-marquee-set[aria-hidden]{display:none}}
+
+/* Readiness assessment: hide the score until a question is answered */
+#assessment-score:empty{display:none}
+#assessment-score:empty+#assessment-label{margin-top:10px}
+
+/* Assessment + ROI: cards size to their content; the short card follows the reader */
+.tool-grid:has(#assessment-score),.tool-grid:has(#roi-calc){align-items:start}
+@media (min-width:851px) and (min-height:720px){
+.tool-grid>.tool:has(#assessment-score:empty){position:sticky;top:96px}
+}
+
+/* Form dropdowns: custom chevron with comfortable space from the right border */
+.field select,.tool select{-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer;padding-right:46px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%23183047' stroke-width='1.7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 18px center;background-size:12px 8px}
+.field select:hover,.tool select:hover{border-color:#a9bccb}
+
+/* Testimonial headshots */
+.hp-tq-av.hp-tq-photo{flex:0 0 52px;height:52px;padding:0;overflow:hidden;background:#e8f2fa;box-shadow:0 0 0 3px #fff,0 0 0 4px #d6e4ef}
+.hp-tq-av.hp-tq-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
