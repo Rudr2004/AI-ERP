@@ -127,3 +127,12 @@ function run(){rows.forEach(function(r){var k=[].slice.call(r.children);k.forEac
 if(window.innerWidth<901||k.length!==2)return;var a=k[0].offsetHeight,b=k[1].offsetHeight,s=a<b?k[0]:k[1],h=Math.min(a,b),H=Math.max(a,b);
 if(H-h>80&&h<window.innerHeight-130)s.classList.add('x-stick');});}
 var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(run,150);});window.addEventListener('load',run);run();})();
+
+/* Avatar intro video popup: loads the player only when opened, removes it on close (stops audio) */
+(function(){var m=document.getElementById('avatar-modal');if(!m)return;var frame=m.querySelector('.av-frame'),last=null;
+function open(e){if(e)e.preventDefault();last=document.activeElement;if(!frame.querySelector('iframe')){var f=document.createElement('iframe');f.src=frame.getAttribute('data-src');f.title='SoluLab Construction ERP intro video';f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('allowfullscreen','');frame.appendChild(f);}
+m.hidden=false;document.body.classList.add('av-open');var c=m.querySelector('.av-close');if(c)c.focus();}
+function close(){if(m.hidden)return;m.hidden=true;document.body.classList.remove('av-open');frame.innerHTML='';if(last&&last.focus)last.focus();}
+document.querySelectorAll('[data-avatar-open]').forEach(function(b){b.addEventListener('click',open);});
+m.querySelectorAll('[data-avatar-close]').forEach(function(b){b.addEventListener('click',close);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
