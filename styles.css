@@ -414,3 +414,8 @@ html{scroll-behavior:smooth}body:has(.hp-dark) section[id]{scroll-margin-top:92p
 .erp-chapters .on b{color:var(--red)}
 .erp-walk{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:center}
 @media(max-width:900px){.erp-walk{grid-template-columns:1fr;gap:26px}}
+
+/* Featured organization logos (images from solulab.com) */
+.hp-logos-img{align-items:center;justify-content:space-around;gap:24px 36px}
+.hp-logos-img img{display:block;height:auto;max-width:100%;object-fit:contain}
+@media (max-width:640px){.hp-logos-img{justify-content:center;gap:22px 30px}.hp-logos-img img{max-height:44px;width:auto}}
