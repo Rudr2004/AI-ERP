@@ -120,3 +120,10 @@ live('hp-cash-calc',c=>{const ob=c.aed('hc_oblig');const st=[['hc_unsub','paymen
   function mark(){var t=v.currentTime,cur=0;items.forEach(function(li,i){if(t>=Number(li.querySelector('button').getAttribute('data-t'))-0.25)cur=i;});
     items.forEach(function(li,i){li.classList.toggle('on',i===cur);});}
   v.addEventListener('timeupdate',mark);mark();});})();
+
+/* Split rows: pin the shorter column while the longer one scrolls (desktop only) */
+(function(){var rows=[].slice.call(document.querySelectorAll('.x-split'));if(!rows.length)return;
+function run(){rows.forEach(function(r){var k=[].slice.call(r.children);k.forEach(function(c){c.classList.remove('x-stick');});
+if(window.innerWidth<901||k.length!==2)return;var a=k[0].offsetHeight,b=k[1].offsetHeight,s=a<b?k[0]:k[1],h=Math.min(a,b),H=Math.max(a,b);
+if(H-h>80&&h<window.innerHeight-130)s.classList.add('x-stick');});}
+var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(run,150);});window.addEventListener('load',run);run();})();
