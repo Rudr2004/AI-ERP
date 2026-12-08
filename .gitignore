@@ -1,0 +1,6 @@
+# Vercel CLI local folder
+.vercel
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
