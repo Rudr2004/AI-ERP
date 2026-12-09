@@ -730,3 +730,9 @@ section:has(> .wrap > #uc-list) > .wrap{position:relative;z-index:1}
 .hp-build.in .hp-build-tags .t2{transition-delay:1s}
 .hp-build.in .hp-build-tags .t3{transition-delay:1.7s}
 @media (prefers-reduced-motion:reduce){.hp-build-tags .t{opacity:1;transform:none;transition:none}}
+
+
+/* Review cleanup: footer has 4 columns now; SoluLab facts panel on case studies */
+@media(min-width:981px){.x-footer-grid{grid-template-columns:1.5fr 1fr 1fr 1.2fr}}
+.cs-facts{grid-template-columns:1fr 1fr}
+@media(max-width:560px){.cs-facts{grid-template-columns:1fr 1fr}}
