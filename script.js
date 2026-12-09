@@ -144,3 +144,31 @@ v.scrollIntoView({behavior:'smooth',block:'center'});var p=v.play();if(p&&p.catc
 
 /* FAQ: open the answer a link points to (e.g. faq.html#implementation) */
 (function(){function o(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;requestAnimationFrame(function(){d.scrollIntoView({block:'start'});});}}o();window.addEventListener('hashchange',o);})();
+
+
+/* Homepage: scroll reveal, count-up stats and animated graphics */
+(function(){
+  if(!document.querySelector('.hp-hero')||!('IntersectionObserver' in window))return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+  document.querySelectorAll('.hp-life-track,.hp-build').forEach(function(el){io.observe(el);});
+  if(!reduce){
+    ['.hp-chal','.hp-life figure','.hp-cap','.hp-res','.hp-exp','.hp-why>div','.hp-steps li'].forEach(function(sel){
+      document.querySelectorAll(sel).forEach(function(el){
+        var i=Array.prototype.indexOf.call(el.parentNode.children,el);
+        el.classList.add('rv');el.style.transitionDelay=Math.min(i,6)*80+'ms';io.observe(el);
+      });
+    });
+  }
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var b=e.target,m=b.textContent.match(/^([^\d]*)([\d.]+)(.*)$/);if(!m||reduce)return;
+    var end=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));b.textContent=m[1]+v.toFixed(dec)+m[3];if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });},{threshold:.6});
+  document.querySelectorAll('.section .x-stats b').forEach(function(b){cio.observe(b);});
+})();
+
+/* Homepage reveal safety net: show anything already scrolled past (fast scrolls, anchor jumps) */
+(function(){if(!document.querySelector('.hp-hero'))return;var q=false;function chk(){q=false;var h=window.innerHeight;document.querySelectorAll('.rv:not(.in),.hp-life-track:not(.in),.hp-build:not(.in)').forEach(function(e){if(e.getBoundingClientRect().top<h)e.classList.add('in');});}window.addEventListener('scroll',function(){if(!q){q=true;setTimeout(chk,120);}},{passive:true});window.addEventListener('load',chk);})();
