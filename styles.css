@@ -520,3 +520,9 @@ body.av-open{overflow:hidden}
 .av-copy .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 .av-copy .hero-actions .btn{width:auto;margin:0}
 @media(max-width:900px){.av-intro{grid-template-columns:1fr;gap:30px}.av-player{width:min(320px,100%);margin:0 auto}.av-copy{text-align:left}}
+
+/* Avatar video in full screen: show the whole portrait frame (no zoom/crop) */
+.av-player video:fullscreen{object-fit:contain;background:#000}
+.av-player video:-webkit-full-screen{object-fit:contain;background:#000}
+.av-player video{object-fit:contain}
+.av-player{box-sizing:content-box}
