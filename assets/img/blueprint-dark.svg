@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <g opacity=".5" stroke-width=".8">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640M0 360H640"/>
+    <path d="M60 0V420M120 0V420M180 0V420M240 0V420M300 0V420M360 0V420M420 0V420M480 0V420M540 0V420M600 0V420"/>
+  </g>
+  <!-- tower crane -->
+  <path d="M150 400V70M168 400V70M150 70h18"/>
+  <path d="M150 380l18-20M150 360l18 20M150 340l18-20M150 320l18 20M150 300l18-20M150 280l18 20M150 260l18-20M150 240l18 20M150 220l18-20M150 200l18 20M150 180l18-20M150 160l18 20M150 140l18-20M150 120l18 20M150 100l18-20"/>
+  <path d="M159 70V40M70 70h340M70 82h340M159 40 70 70M159 40l251 30"/>
+  <path d="M90 70l10 12 10-12 10 12 10-12 10 12M190 70l10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12"/>
+  <rect x="72" y="84" width="34" height="22"/>
+  <path d="M330 82v120M322 202h16l-8 12z"/>
+  <!-- building frame -->
+  <path d="M360 400V250h220v150M360 300h220M360 350h220M415 250v150M470 250v150M525 250v150"/>
+  <path d="M360 250l55 50M415 250l55 50M470 250l55 50M525 250l55 50" opacity=".6"/>
+  <!-- dimension line -->
+  <path d="M360 232h220M360 226v12M580 226v12" stroke-dasharray="4 5"/>
+</svg>

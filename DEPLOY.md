@@ -15,7 +15,7 @@ git remote add origin https://github.com/<your-account>/<your-repo>.git
 git push -u origin main
 ```
 
-The videos are about 23 MB (`assets/solulab-construction-erp-demo.mp4`) and 32 MB (`assets/solulab-erp-avatar-intro.mp4`). Both are under GitHub's 100 MB per-file limit, so you don't need Git LFS.
+The videos are about 23 MB (`assets/solulab-construction-erp-demo.mp4`) and 16 MB (`assets/datum-intro-final.mp4`). Both are under GitHub's 100 MB per-file limit, so you don't need Git LFS.
 
 ## 2. Import into Vercel
 
@@ -75,3 +75,8 @@ If sending fails, the form shows a fallback email link that already points to sc
 - The header and the footer use the DATUM mark `assets/datum-logo.svg`, with a white version, `assets/datum-logo-white.svg`, on the dark footer. Next to the mark is the "DATUM / by SoluLab" name.
 - The favicons are built from the same mark.
 - To use a full logo file that already includes the name, replace the `dm-logo` markup in each page with an `<img>` of that file.
+
+## Use case card photos
+
+`assets/img/uc/uc-01.jpg` to `uc-20.jpg` are free photos from Unsplash (Unsplash License: free for commercial use, no attribution required). Each is cropped to 1200x480 (5:2), the exact shape of the card header, so the browser does not trim them. Source photo IDs, in card order:
+1603901622056-0a5bee231395, 1772588627373-729b0f47e5bb, 1504307651254-35680f356dfd, 1757436382135-5cb8e5cbcda5, 1761227447538-f4e1ec0a9df6, 1775049525334-6a797b803823, 1758518730327-98070967caab, 1784644579477-3fa2b0af8ac2, 1758979658225-c833408a2e0b, 1586528116311-ad8dd3c8310d, 1768677903496-becc4be07258, 1778074762022-c33cc42f79ae, 1541888946425-d81bb19240f5, 1764422743505-97c9ea0e43f2, 1621905251189-08b45d6a269e, 1721244654392-9c912a6eb236, 1450101499163-c8848c66ca85, 1788773516953-7f55bb58775a, 1454165804606-c3d57bc86b40, 1551288049-bebda4e38f71 (view any at https://unsplash.com/photos/<id>).

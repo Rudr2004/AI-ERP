@@ -576,3 +576,69 @@ a.logo:hover .dm-word small{color:#607386}
 a.logo:hover .dm-white .dm-word small{color:rgba(255,255,255,.72)}
 .logo .dm-word b{color:#0b3153}
 .logo .dm-white .dm-word b{color:#fff}
+
+/* Primary and secondary demo CTAs side by side */
+.hp-dark .hero-actions{flex-direction:row;flex-wrap:wrap;align-items:center}
+.hp-cta-row{align-items:center}
+.hp-cta-row .btn{width:auto;margin:0;font-size:16px;padding:15px 26px}
+@media(max-width:480px){.hp-dark .hero-actions .btn,.hp-cta-row .btn{width:100%;justify-content:center;text-align:center}}
+
+/* Print / save buttons: breathing room above */
+#roi-print,#assessment-print{margin-top:22px}
+
+/* ===== Construction imagery & blueprint graphics ===== */
+.x-hero{background:linear-gradient(90deg,#0b3153 0%,rgba(11,49,83,.97) 38%,rgba(8,39,67,.80) 100%),url(assets/img/tower-crane.jpg) right center/cover no-repeat}
+.x-hero:after{content:"";position:absolute;right:-40px;bottom:-30px;width:520px;height:340px;background:url(assets/img/blueprint-dark.svg) no-repeat center/contain;opacity:.16;pointer-events:none}
+.pagehero{position:relative;overflow:hidden;background:linear-gradient(90deg,#0b3153 0%,rgba(11,49,83,.96) 45%,rgba(11,49,83,.76) 100%),url(assets/img/site-aerial.jpg) right center/cover no-repeat}
+.pagehero .wrap{position:relative;z-index:1}
+.hp-dark{position:relative}
+.hp-dark:before{content:"";position:absolute;left:-30px;bottom:-20px;width:560px;height:360px;background:url(assets/img/blueprint-dark.svg) no-repeat center/contain;opacity:.07;pointer-events:none}
+.section.alt{position:relative;background-image:url(assets/img/blueprint-light.svg);background-repeat:no-repeat;background-position:right -60px bottom -40px;background-size:460px auto}
+.section.alt>.wrap{position:relative}
+@media(max-width:700px){.section.alt{background-size:260px auto}.x-hero:after,.hp-dark:before{display:none}}
+
+/* Homepage challenge cards: photo header */
+.hp-chal{overflow:hidden}
+.hp-chal-img{margin:-24px -26px 18px;height:150px;overflow:hidden}
+.hp-chal-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.hp-chal:hover .hp-chal-img img{transform:scale(1.04)}
+
+/* Use cases: construction photo band */
+.uc-photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.uc-photo{margin:0;position:relative;border-radius:18px;overflow:hidden;height:230px;box-shadow:0 18px 40px rgba(11,49,83,.14)}
+.uc-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.uc-photo figcaption{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(8,39,67,.92));color:#fff;display:flex;flex-direction:column;gap:4px}
+.uc-photo figcaption b{font-size:16px}
+.uc-photo figcaption span{font-size:13px;color:#d4e2ec;line-height:1.45}
+@media(max-width:860px){.uc-photo-grid{grid-template-columns:1fr}.uc-photo{height:200px}}
+
+/* Construction client logos in the Trusted by strip */
+.hp-marquee-set img.hp-client{height:38px;max-height:38px;width:auto}
+.hp-marquee-set img.hp-client[src*="jrm"]{height:22px}
+.hp-marquee-set img.hp-client[src*="ginco"]{height:52px;max-height:52px}
+.hp-marquee-track{animation-duration:52s}
+@media (max-width:640px){.hp-marquee-set img.hp-client{height:28px}.hp-marquee-set img.hp-client[src*="jrm"]{height:16px}.hp-marquee-set img.hp-client[src*="ginco"]{height:40px;max-height:40px}.hp-marquee-track{animation-duration:40s}}
+
+/* Use case cards: construction photo / ERP screen covers */
+#uc-list .x-card{overflow:hidden}
+.uc-cover{position:relative;margin:-24px -24px 18px;height:150px;overflow:hidden;background:#eaf1f7;border-bottom:1px solid #e3eaf0}
+.uc-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.uc-cover.ui img{object-position:left top}
+.uc-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,49,83,0) 55%,rgba(11,49,83,.28))}
+.uc-cover.ui:after{background:linear-gradient(180deg,rgba(255,255,255,0) 60%,rgba(11,49,83,.12))}
+.uc-cover span{position:absolute;z-index:1;right:12px;top:12px;background:#0b3153;color:#fff;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+#uc-list .x-card:hover .uc-cover img{transform:scale(1.04)}
+
+/* Use case library: blueprint backdrop */
+#uc-list{position:relative}
+section:has(> .wrap > #uc-list){background:linear-gradient(180deg,#fff 0%,#f5f9fc 100%),#fff;position:relative;overflow:hidden}
+section:has(> .wrap > #uc-list):before,section:has(> .wrap > #uc-list):after{content:"";position:absolute;width:620px;height:410px;background:url(assets/img/blueprint-light.svg) no-repeat center/contain;opacity:.09;pointer-events:none}
+section:has(> .wrap > #uc-list):before{left:-140px;top:38%}
+section:has(> .wrap > #uc-list):after{right:-140px;top:8%;transform:scaleX(-1)}
+section:has(> .wrap > #uc-list) > .wrap{position:relative;z-index:1}
+.section.alt{background-size:560px auto}
+
+/* Use case covers: one 5:2 photo per card, shown uncropped */
+.uc-cover{height:auto;aspect-ratio:5/2}
+.uc-cover img{object-fit:cover;object-position:center}
+.uc-cover:after{background:linear-gradient(180deg,rgba(11,49,83,0) 65%,rgba(11,49,83,.18))}
