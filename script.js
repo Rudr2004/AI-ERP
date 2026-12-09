@@ -136,3 +136,8 @@ function close(){if(m.hidden)return;m.hidden=true;document.body.classList.remove
 document.querySelectorAll('[data-avatar-open]').forEach(function(b){b.addEventListener('click',open);});
 m.querySelectorAll('[data-avatar-close]').forEach(function(b){b.addEventListener('click',close);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+
+/* Hero "Watch the 2-minute intro": scroll to the inline intro video and start it */
+(function(){document.querySelectorAll('[data-avatar-play]').forEach(function(b){b.addEventListener('click',function(){
+var v=document.getElementById(b.getAttribute('data-avatar-play'));if(!v)return;
+v.scrollIntoView({behavior:'smooth',block:'center'});var p=v.play();if(p&&p.catch)p.catch(function(){});});});})();

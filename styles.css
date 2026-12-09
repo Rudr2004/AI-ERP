@@ -509,3 +509,14 @@ body.av-open{overflow:hidden}
 /* No pinned columns anywhere: both sides of split rows and tool grids scroll together */
 .x-split>.x-stick,.x-split>*{position:static}
 .tool-grid>.tool,.tool-grid>.tool:has(#assessment-score:empty){position:static}
+
+/* Homepage: inline 2-minute avatar introduction video (portrait) */
+.av-intro{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:64px;align-items:center;justify-content:center}
+.av-player{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#06213b;box-shadow:0 30px 70px rgba(11,49,83,.24);border:6px solid #fff;outline:1px solid #dce6ee}
+.av-player video{display:block;width:100%;height:100%;object-fit:cover;background:#06213b}
+.av-copy h2{margin:0 0 12px}
+.av-copy .muted{font-size:16px;line-height:1.65;max-width:560px}
+.av-copy .hp-checks{margin:18px 0 26px}
+.av-copy .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.av-copy .hero-actions .btn{width:auto;margin:0}
+@media(max-width:900px){.av-intro{grid-template-columns:1fr;gap:30px}.av-player{width:min(320px,100%);margin:0 auto}.av-copy{text-align:left}}
