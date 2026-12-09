@@ -563,3 +563,16 @@ body.av-open{overflow:hidden}
 /* Homepage resources: six cards in a clean 3 x 2 grid */
 @media(min-width:1000px){.hp-resgrid{grid-template-columns:repeat(3,1fr)}}
 .faq-long details{scroll-margin-top:96px}
+
+/* DATUM logo mark (official asset) */
+.dm-ico{width:44px;height:44px;object-fit:contain;margin:-4px -2px -4px -6px}
+@media(max-width:600px){.dm-ico{width:40px;height:40px}}
+
+/* Logo link: no underline or colour change on hover */
+a.logo,a.logo:hover,a.logo:focus{text-decoration:none}
+a.logo:hover .dm-word b{color:#0b3153}
+a.logo:hover .dm-word small{color:#607386}
+.dm-white .dm-word b,a.logo:hover .dm-white .dm-word b{color:#fff}
+a.logo:hover .dm-white .dm-word small{color:rgba(255,255,255,.72)}
+.logo .dm-word b{color:#0b3153}
+.logo .dm-white .dm-word b{color:#fff}

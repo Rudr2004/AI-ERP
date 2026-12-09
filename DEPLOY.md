@@ -70,7 +70,8 @@ If sending fails, the form shows a fallback email link that already points to sc
 - Try the interactive product demo, ROI calculator and readiness assessment.
 - Add a custom domain under **Project → Settings → Domains** if you want one.
 
-## Brand assets still to swap in
+## Brand assets
 
-The header and footer use an interim DATUM wordmark: the `dm-logo` markup in each page, styled by the `DATUM branding` block in `styles.css`.
-When the official DATUM logo arrives, replace that markup with an `<img>` of the logo in all 13 pages and update the favicons (`favicon.svg`, `favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/icon-192.png`, `assets/icon-512.png`).
+- The header and the footer use the DATUM mark `assets/datum-logo.svg`, with a white version, `assets/datum-logo-white.svg`, on the dark footer. Next to the mark is the "DATUM / by SoluLab" name.
+- The favicons are built from the same mark.
+- To use a full logo file that already includes the name, replace the `dm-logo` markup in each page with an `<img>` of that file.
