@@ -1,0 +1,458 @@
+{
+ "book-a-demo-mobile": {
+  "page": "book-a-demo.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 76,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2265.6039999999994,
+  "cls": 0,
+  "tbt": 1037.5,
+  "fcp": 1269.9009999999998,
+  "benchmark": 746.5,
+  "failed_a11y": []
+ },
+ "book-a-demo-desktop": {
+  "page": "book-a-demo.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 91,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 1057.3880000000001,
+  "cls": 0,
+  "tbt": 202.70400000000018,
+  "fcp": 641.592,
+  "benchmark": 852.5,
+  "failed_a11y": []
+ },
+ "capabilities-mobile": {
+  "page": "capabilities.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 69,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2338.4219999999996,
+  "cls": 0,
+  "tbt": 2574.9999999999995,
+  "fcp": 1063.422,
+  "benchmark": 923,
+  "failed_a11y": []
+ },
+ "capabilities-desktop": {
+  "page": "capabilities.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 68,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 813.194,
+  "cls": 0,
+  "tbt": 1062.5,
+  "fcp": 519.2985,
+  "benchmark": 799.5,
+  "failed_a11y": []
+ },
+ "construction-erp-case-studies-mobile": {
+  "page": "construction-erp-case-studies.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 72,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2125.5009999999997,
+  "cls": 0,
+  "tbt": 1637.7494999999997,
+  "fcp": 1075.501,
+  "benchmark": 711.5,
+  "failed_a11y": []
+ },
+ "construction-erp-case-studies-desktop": {
+  "page": "construction-erp-case-studies.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 65,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 878.8354999999999,
+  "cls": 0,
+  "tbt": 1407,
+  "fcp": 445.953,
+  "benchmark": 613.5,
+  "failed_a11y": []
+ },
+ "construction-erp-use-cases-mobile": {
+  "page": "construction-erp-use-cases.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 67,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2415.6500000000005,
+  "cls": 0,
+  "tbt": 3440.0000000000005,
+  "fcp": 1065.65,
+  "benchmark": 781.5,
+  "failed_a11y": []
+ },
+ "construction-erp-use-cases-desktop": {
+  "page": "construction-erp-use-cases.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 70,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 744.7650000000001,
+  "cls": 0,
+  "tbt": 852.5000000000001,
+  "fcp": 479.706,
+  "benchmark": 636,
+  "failed_a11y": []
+ },
+ "faq-mobile": {
+  "page": "faq.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 71,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2380.817,
+  "cls": 0,
+  "tbt": 1634.0915,
+  "fcp": 1180.817,
+  "benchmark": 844,
+  "failed_a11y": []
+ },
+ "faq-desktop": {
+  "page": "faq.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 70,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 988.4329999999999,
+  "cls": 0,
+  "tbt": 771.4999999999998,
+  "fcp": 628.3109999999999,
+  "benchmark": 734.5,
+  "failed_a11y": []
+ },
+ "index-mobile": {
+  "page": "index.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 67,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2722.067,
+  "cls": 0,
+  "tbt": 2165.9665,
+  "fcp": 1297.067,
+  "benchmark": 672,
+  "failed_a11y": []
+ },
+ "index-desktop": {
+  "page": "index.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 70,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 916.3664999999999,
+  "cls": 0.0001925396266858633,
+  "tbt": 880.0000000000002,
+  "fcp": 537.819,
+  "benchmark": 854,
+  "failed_a11y": []
+ },
+ "integrations-mobile": {
+  "page": "integrations.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 66,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2473.173,
+  "cls": 0,
+  "tbt": 3859.4134999999997,
+  "fcp": 1348.173,
+  "benchmark": 687.5,
+  "failed_a11y": []
+ },
+ "integrations-desktop": {
+  "page": "integrations.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 69,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 833.076,
+  "cls": 0,
+  "tbt": 1088.5,
+  "fcp": 496.538,
+  "benchmark": 546.5,
+  "failed_a11y": []
+ },
+ "interactive-demo-mobile": {
+  "page": "interactive-demo.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 69,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2476.3320000000003,
+  "cls": 0,
+  "tbt": 2271.834,
+  "fcp": 1276.3319999999999,
+  "benchmark": 669.5,
+  "failed_a11y": []
+ },
+ "interactive-demo-desktop": {
+  "page": "interactive-demo.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 93,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 722.566,
+  "cls": 0,
+  "tbt": 197.00000000000017,
+  "fcp": 421.283,
+  "benchmark": 816,
+  "failed_a11y": []
+ },
+ "pricing-mobile": {
+  "page": "pricing.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 69,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2407.8100000000004,
+  "cls": 0,
+  "tbt": 2282.0000000000005,
+  "fcp": 1263.905,
+  "benchmark": 876,
+  "failed_a11y": []
+ },
+ "pricing-desktop": {
+  "page": "pricing.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 71,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 791.184,
+  "cls": 0,
+  "tbt": 814,
+  "fcp": 421.456,
+  "benchmark": 812.5,
+  "failed_a11y": [
+   "link-in-text-block"
+  ]
+ },
+ "product-demo-mobile": {
+  "page": "product-demo.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 60,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "lcp": 3195.594,
+  "cls": 0,
+  "tbt": 4296.2029999999995,
+  "fcp": 1695.594,
+  "benchmark": 836.5,
+  "failed_a11y": []
+ },
+ "product-demo-desktop": {
+  "page": "product-demo.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 67,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 837.1067499999999,
+  "cls": 0,
+  "tbt": 1166.4695000000002,
+  "fcp": 444.0609999999999,
+  "benchmark": 862.5,
+  "failed_a11y": []
+ },
+ "readiness-assessment-mobile": {
+  "page": "readiness-assessment.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 91,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2297.4790000000003,
+  "cls": 0,
+  "tbt": 326,
+  "fcp": 1097.479,
+  "benchmark": 805,
+  "failed_a11y": []
+ },
+ "readiness-assessment-desktop": {
+  "page": "readiness-assessment.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 86,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 866.1639999999999,
+  "cls": 0.09478488076739182,
+  "tbt": 266.49999999999983,
+  "fcp": 513.082,
+  "benchmark": 824.5,
+  "failed_a11y": []
+ },
+ "roi-calculator-mobile": {
+  "page": "roi-calculator.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 71,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2698.7974999999997,
+  "cls": 0,
+  "tbt": 1393.4809999999993,
+  "fcp": 1329.038,
+  "benchmark": 780.5,
+  "failed_a11y": [
+   "link-in-text-block",
+   "td-has-header"
+  ]
+ },
+ "roi-calculator-desktop": {
+  "page": "roi-calculator.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 80,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 1085.14,
+  "cls": 0.002444228810329426,
+  "tbt": 385.0000000000001,
+  "fcp": 662.76,
+  "benchmark": 851,
+  "failed_a11y": [
+   "link-in-text-block",
+   "td-has-header"
+  ]
+ },
+ "security-mobile": {
+  "page": "security.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 67,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 2353.832,
+  "cls": 0,
+  "tbt": 3889.084,
+  "fcp": 1153.8319999999999,
+  "benchmark": 845.5,
+  "failed_a11y": []
+ },
+ "security-desktop": {
+  "page": "security.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 46,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "lcp": 3191.163,
+  "cls": 0.00295919571123891,
+  "tbt": 533.279,
+  "fcp": 2127.442,
+  "benchmark": 782,
+  "failed_a11y": []
+ },
+ "solutions-mobile": {
+  "page": "solutions.html",
+  "form": "mobile",
+  "scores": {
+   "performance": 68,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "lcp": 3286.5469999999996,
+  "cls": 0,
+  "tbt": 909.0000000000002,
+  "fcp": 1698.6979999999999,
+  "benchmark": 748,
+  "failed_a11y": []
+ },
+ "solutions-desktop": {
+  "page": "solutions.html",
+  "form": "desktop",
+  "scores": {
+   "performance": 67,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "lcp": 840.2759999999998,
+  "cls": 4.764655882274816e-05,
+  "tbt": 1008.4999999999999,
+  "fcp": 491.194,
+  "benchmark": 685.5,
+  "failed_a11y": []
+ }
+}

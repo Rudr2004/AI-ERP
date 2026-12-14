@@ -6,29 +6,262 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     },
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
       ]
     },
     {
       "source": "/styles.css",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
       ]
     },
     {
       "source": "/script.js",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/solutions/general-contractors",
+      "destination": "/solutions.html?segment=general-contractors",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/mep",
+      "destination": "/solutions.html?segment=mep",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/fit-out",
+      "destination": "/solutions.html?segment=fit-out",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/infrastructure",
+      "destination": "/solutions.html?segment=infrastructure",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/epc",
+      "destination": "/solutions.html?segment=epc",
+      "permanent": false
+    },
+    {
+      "source": "/solutions/specialty",
+      "destination": "/solutions.html?segment=specialty",
+      "permanent": false
+    },
+    {
+      "source": "/gc",
+      "destination": "/solutions.html?segment=general-contractors",
+      "permanent": false
+    },
+    {
+      "source": "/for/director",
+      "destination": "/solutions.html?role=director",
+      "permanent": false
+    },
+    {
+      "source": "/for/cfo",
+      "destination": "/solutions.html?role=finance",
+      "permanent": false
+    },
+    {
+      "source": "/for/project-manager",
+      "destination": "/solutions.html?role=project-manager",
+      "permanent": false
+    },
+    {
+      "source": "/for/commercial",
+      "destination": "/solutions.html?role=commercial",
+      "permanent": false
+    },
+    {
+      "source": "/for/procurement",
+      "destination": "/solutions.html?role=procurement",
+      "permanent": false
+    },
+    {
+      "source": "/for/site",
+      "destination": "/solutions.html?role=site",
+      "permanent": false
+    },
+    {
+      "source": "/challenge/margin",
+      "destination": "/solutions.html?challenge=margin",
+      "permanent": false
+    },
+    {
+      "source": "/challenge/delays",
+      "destination": "/solutions.html?challenge=delays",
+      "permanent": false
+    },
+    {
+      "source": "/challenge/cash",
+      "destination": "/solutions.html?challenge=cash",
+      "permanent": false
+    },
+    {
+      "source": "/use-cases/:slug",
+      "destination": "/construction-erp-use-cases.html?uc=:slug",
+      "permanent": false
+    },
+    {
+      "source": "/us",
+      "destination": "/index.html?region=us",
+      "permanent": false
+    },
+    {
+      "source": "/gcc",
+      "destination": "/index.html?region=gcc",
+      "permanent": false
+    },
+    {
+      "source": "/tour",
+      "destination": "/interactive-demo.html",
+      "permanent": false
+    },
+    {
+      "source": "/walkthrough",
+      "destination": "/product-demo.html",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/book-a-demo.html",
+      "permanent": false
+    },
+    {
+      "source": "/book",
+      "destination": "/book-a-demo.html",
+      "permanent": false
+    },
+    {
+      "source": "/roi",
+      "destination": "/roi-calculator.html",
+      "permanent": false
+    },
+    {
+      "source": "/assessment",
+      "destination": "/readiness-assessment.html",
+      "permanent": false
+    },
+    {
+      "source": "/brochure",
+      "destination": "/construction-erp-brochure.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html",
+      "permanent": false
+    },
+    {
+      "source": "/security",
+      "destination": "/security.html",
+      "permanent": false
+    },
+    {
+      "source": "/integrations",
+      "destination": "/integrations.html",
+      "permanent": false
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/construction-erp-case-studies.html",
+      "permanent": false
+    },
+    {
+      "source": "/use-cases",
+      "destination": "/construction-erp-use-cases.html",
+      "permanent": false
+    },
+    {
+      "source": "/roles/ceo",
+      "destination": "/solutions.html?role=director",
+      "permanent": false
+    },
+    {
+      "source": "/roles/director",
+      "destination": "/solutions.html?role=director",
+      "permanent": false
+    },
+    {
+      "source": "/roles/cfo",
+      "destination": "/solutions.html?role=finance",
+      "permanent": false
+    },
+    {
+      "source": "/roles/finance",
+      "destination": "/solutions.html?role=finance",
+      "permanent": false
+    },
+    {
+      "source": "/roles/project-director",
+      "destination": "/solutions.html?role=project-manager",
+      "permanent": false
+    },
+    {
+      "source": "/roles/project-manager",
+      "destination": "/solutions.html?role=project-manager",
+      "permanent": false
+    },
+    {
+      "source": "/roles/commercial",
+      "destination": "/solutions.html?role=commercial",
+      "permanent": false
+    },
+    {
+      "source": "/roles/qs",
+      "destination": "/solutions.html?role=commercial",
+      "permanent": false
+    },
+    {
+      "source": "/roles/procurement",
+      "destination": "/solutions.html?role=procurement",
+      "permanent": false
+    },
+    {
+      "source": "/roles/site",
+      "destination": "/solutions.html?role=site",
+      "permanent": false
     }
   ]
 }

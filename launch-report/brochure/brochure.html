@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>DATUM Construction ERP brochure</title>
+<!-- Source for construction-erp-brochure.pdf. Build with: python -I launch-report/brochure/build-brochure.py [BASE_URL]
+     {{BASE}} is replaced with the site base URL and {{UTM}} with the brochure campaign parameters. -->
+<style>
+@font-face{font-family:Inter;src:url(../../assets/fonts/inter-latin.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;color:#14233C;font-size:10.5pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:#C52242;text-decoration:none;font-weight:700}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:18mm 16mm 20mm}
+.pg:last-child{page-break-after:auto}
+.ft{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:#8590A3;border-top:1px solid #E3E7EE;padding-top:3mm}
+.ey{font-size:8.5pt;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#C52242;margin:0 0 2mm}
+h1{font-size:34pt;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:22pt;line-height:1.12;margin:0 0 3mm;letter-spacing:-.01em}
+h3{font-size:12.5pt;margin:0 0 1.5mm}
+p{margin:0 0 3mm}
+.lead{font-size:12pt;color:#41506A}
+.muted{color:#5B6678}.small{font-size:8.5pt;color:#5B6678}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
+.card{border:1px solid #E3E7EE;border-radius:4mm;padding:5mm;background:#fff}
+.navy{background:#14233C;color:#fff}.navy .muted{color:#C9D2E3}
+.tag{display:inline-block;font-size:7.5pt;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:1mm 2.4mm;border-radius:9mm;background:#FBE9ED;color:#A31B37}
+.tag.g{background:#E6F5EC;color:#11663A}.tag.b{background:#EEF2F8;color:#14233C}
+.k{font-size:20pt;font-weight:800;line-height:1.1;color:#C52242}
+ul.ck{list-style:none;padding:0;margin:0}ul.ck li{padding-left:5mm;position:relative;margin:0 0 1.6mm}ul.ck li::before{content:'';position:absolute;left:0;top:1.8mm;width:2.2mm;height:2.2mm;border-radius:50%;background:#C52242}
+.shot{border:1px solid #E3E7EE;border-radius:3mm;overflow:hidden;background:#F6F7FA}.shot img{display:block;width:100%}
+.cap{font-size:8pt;color:#5B6678;margin:1.5mm 0 0}
+/* cover */
+.cover{padding:0;background:#14233C;color:#fff}
+.cover .ph{height:132mm;background:url(../../assets/img/home/hero.jpg) center/cover;position:relative}
+.cover .ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,60,.15),#14233C)}
+.cover .in{padding:0 16mm;position:relative;margin-top:-22mm}
+.cover h1{font-size:38pt;color:#fff}.cover h1 em{font-style:normal;color:#FF8FA5}
+.cover .lead{color:#D5DCE8;font-size:12.5pt;max-width:160mm;margin-top:6mm}
+.logo{display:flex;align-items:center;gap:3mm;position:absolute;top:14mm;left:16mm;z-index:2}.logo b{font-size:16pt;letter-spacing:.04em}.logo small{display:block;font-size:8pt;opacity:.8}
+.cover .pills{display:flex;gap:3mm;flex-wrap:wrap;margin-top:8mm}.cover .pills span{border:1px solid rgba(255,255,255,.3);border-radius:9mm;padding:1.6mm 4mm;font-size:9pt}
+.cover .ft{color:#AEB8CC;border-color:rgba(255,255,255,.18)}
+/* flow */
+.flow{display:flex;gap:2mm;margin:4mm 0}.flow div{flex:1;background:#F6F7FA;border-radius:3mm;padding:3mm;text-align:center;font-weight:700;font-size:9.5pt;position:relative}
+.flow div:not(:last-child)::after{content:'\2192';position:absolute;right:-2.2mm;top:50%;transform:translateY(-50%);color:#C52242;font-weight:800}
+.mods{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm}
+.mod{border:1px solid #E3E7EE;border-radius:3mm;padding:3.2mm 4mm;display:grid;grid-template-columns:9mm 1fr;gap:2mm}
+.mod .n{font-weight:800;color:#C52242;font-size:11pt}.mod b{display:block;font-size:10pt}.mod span{font-size:8.8pt;color:#5B6678}
+.phase{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:3mm 0 6mm}.phase div{border-top:3px solid #C52242;padding-top:2.5mm}.phase b{display:block;font-size:10pt}.phase span{font-size:8.8pt;color:#5B6678}
+.cs{border:1px solid #E3E7EE;border-radius:4mm;padding:5mm;margin-bottom:4mm;display:grid;grid-template-columns:44mm 1fr;gap:5mm}
+.cs img{width:44mm;height:34mm;object-fit:cover;border-radius:2.5mm}
+.met{display:flex;gap:5mm;margin:2mm 0}.met div b{display:block;font-size:15pt;color:#C52242}.met div span{font-size:8pt;color:#5B6678}
+.cta{background:#14233C;color:#fff;border-radius:5mm;padding:9mm 9mm;margin-top:4mm}
+.cta h2{color:#fff}.cta p{color:#D5DCE8}.btn{display:inline-block;background:#C52242;color:#fff;border-radius:9mm;padding:3mm 7mm;font-weight:800;font-size:11pt;margin-top:2mm}
+.lk{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:6mm}.lk a{display:block;border:1px solid #E3E7EE;border-radius:3mm;padding:4mm;color:#14233C}.lk a span{display:block;font-weight:500;color:#5B6678;font-size:9pt}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="pg cover">
+ <div class="logo"><img src="../../assets/datum-logo-white.svg" width="40" height="40" alt=""><div><b>DATUM</b><small>by SoluLab</small></div></div>
+ <div class="ph"></div>
+ <div class="in">
+  <p class="ey" style="color:#FF8FA5">Construction ERP</p>
+  <h1>Protect project margins.<br>Prevent delays.<br><em>Get paid faster.</em></h1>
+  <p class="lead">DATUM connects your sites, procurement, project controls and finance in one configurable construction ERP, so you see where margin, time and cash are slipping while there is still time to act.</p>
+  <div class="pills"><span>10 connected modules</span><span>Tender to collected cash</span><span>AI with human approval</span><span>Phased rollout</span></div>
+ </div>
+ <div class="ft"><span>DATUM by SoluLab &middot; Construction ERP</span><span><a href="{{BASE}}index.html?{{UTM}}" style="color:#fff">{{BASE_SHORT}}</a></span></div>
+</section>
+
+<!-- 2 Why -->
+<section class="pg">
+ <p class="ey">Why contractors choose DATUM</p>
+ <h2>Margin, time and cash leak between disconnected teams.</h2>
+ <p class="lead">Site, procurement, commercial and finance teams each hold part of the picture. By the time the monthly report joins it up, the overrun is locked in, the delay has happened and the cash is late.</p>
+ <div class="grid3" style="margin:6mm 0">
+  <div class="card"><span class="tag">Margin erosion</span><h3 style="margin-top:3mm">Overruns show up too late</h3><p class="muted">Committed cost from POs and subcontracts stays invisible until invoices are booked.</p><p><b>DATUM:</b> every commitment lands on a cost code the day it is approved, with a monthly forecast at completion.</p></div>
+  <div class="card"><span class="tag">Site delays</span><h3 style="margin-top:3mm">Small blockers stop big pours</h3><p class="muted">A late steel delivery, an unbooked inspection or an unconfirmed crew leaves labour and plant idle.</p><p><b>DATUM:</b> look-ahead activities are linked to materials, inspections and crews, and blockers are escalated early.</p></div>
+  <div class="card"><span class="tag">Slow cash</span><h3 style="margin-top:3mm">Completed work isn&rsquo;t billed</h3><p class="muted">Measured work, pending variations and retention tie up working capital while payments fall due.</p><p><b>DATUM:</b> IPCs are built from measured work and tracked through certification to collection.</p></div>
+ </div>
+ <h3>One connected platform</h3>
+ <div class="flow"><div>Site</div><div>Procurement</div><div>Project controls</div><div>Commercial</div><div>Finance</div></div>
+ <div class="card navy" style="margin-top:6mm"><p class="ey" style="color:#FF8FA5">A morning in DATUM</p>
+  <div class="grid3"><div><div class="k" style="color:#fff">AED 3.2M</div><span class="muted">forecast margin erosion across 4 projects</span></div><div><div class="k" style="color:#fff">17</div><span class="muted">activities at risk in the next 14 days</span></div><div><div class="k" style="color:#fff">AED 1.5M</div><span class="muted">completed work ready for billing</span></div></div>
+  </div>
+ <div class="ft"><span>DATUM by SoluLab</span><span>2</span></div>
+</section>
+
+<!-- 3 Product -->
+<section class="pg">
+ <p class="ey">See it in the product</p>
+ <h2>From the cost forecast to the pour to the IPC.</h2>
+ <p class="lead">Every figure links to the records behind it: the PO, the GRN, the daily report or the measurement sheet.</p>
+ <div class="shot"><img src="../../assets/img/product/cost.webp" alt="DATUM cost forecast screen"></div>
+ <p class="cap"><b>Cost control.</b> Commercial Tower forecast: projected cost increase by driver against a 15% target margin.</p>
+ <div class="grid2" style="margin-top:5mm">
+  <div><div class="shot"><img src="../../assets/img/product/site.webp" alt="DATUM site readiness screen"></div><p class="cap"><b>Site readiness.</b> Level 8 pour prerequisites and the cost of a slip.</p></div>
+  <div><div class="shot"><img src="../../assets/img/product/billing.webp" alt="DATUM billing screen"></div><p class="cap"><b>Billing.</b> Completed work turned into a payment application.</p></div>
+ </div>
+ <p style="margin-top:6mm">Try it yourself: <a href="{{BASE}}interactive-demo.html?{{UTM}}">interactive product tour</a> &middot; <a href="{{BASE}}product-demo.html?{{UTM}}">5-minute walkthrough video</a></p>
+ <div class="ft"><span>DATUM by SoluLab</span><span>3</span></div>
+</section>
+
+<!-- 4 Modules -->
+<section class="pg">
+ <p class="ey">Platform</p>
+ <h2>Ten connected modules, from tender to collected cash.</h2>
+ <p class="lead">Start with the three to five modules that pay back first and add the rest in phases. Everything shares one set of BOQs, cost codes, projects and approvals.</p>
+ <div class="mods">
+  <div class="mod"><span class="n">01</span><div><b>Tender &amp; BOQ estimation</b><span>The awarded estimate becomes the budget, with no re-keying and no lost revisions.</span></div></div>
+  <div class="mod"><span class="n">02</span><div><b>Budgeting &amp; cost control</b><span>Margin erosion shows up while there is still time to act, not at month-end.</span></div></div>
+  <div class="mod"><span class="n">03</span><div><b>Procurement &amp; suppliers</b><span>Know what was committed, why a supplier won and which late deliveries put the programme at risk.</span></div></div>
+  <div class="mod"><span class="n">04</span><div><b>Inventory &amp; materials</b><span>Short deliveries are caught before they are paid, and surplus moves between sites.</span></div></div>
+  <div class="mod"><span class="n">05</span><div><b>Site operations &amp; progress</b><span>Head office sees what will stop tomorrow&rsquo;s work before it stops.</span></div></div>
+  <div class="mod"><span class="n">06</span><div><b>Labour, plant &amp; subcontractors</b><span>Labour, plant and subcontract overruns surface before the cost report does.</span></div></div>
+  <div class="mod"><span class="n">07</span><div><b>Commercial &amp; contracts</b><span>Fewer unpriced variations and missed notices giving away margin.</span></div></div>
+  <div class="mod"><span class="n">08</span><div><b>Billing &amp; project finance</b><span>Completed work turns into cash sooner, with deductions applied as your contract defines them.</span></div></div>
+  <div class="mod"><span class="n">09</span><div><b>Documents, approvals &amp; audit</b><span>Evidence for a dispute or an audit is assembled in minutes, not weeks.</span></div></div>
+  <div class="mod"><span class="n">10</span><div><b>Dashboards &amp; AI insights</b><span>Directors see which job is losing money now, while decisions stay with a named approver.</span></div></div>
+ </div>
+ <div class="flow" style="margin-top:7mm"><div>Tender &amp; BOQ</div><div>Budget &amp; plan</div><div>Procure &amp; execute</div><div>Measure &amp; certify</div><div>Bill &amp; collect</div></div>
+ <p>All modules: <a href="{{BASE}}capabilities.html?{{UTM}}">modules &amp; capabilities</a> &middot; <a href="{{BASE}}integrations.html?{{UTM}}">integrations</a></p>
+ <div class="ft"><span>DATUM by SoluLab</span><span>4</span></div>
+</section>
+
+<!-- 5 AI + solutions -->
+<section class="pg">
+ <p class="ey">AI with accountability</p>
+ <h2>AI that explains, people who decide.</h2>
+ <div class="grid3" style="margin:4mm 0 7mm">
+  <div class="card"><h3>Daily briefing</h3><p class="muted">A plain-English summary of what changed overnight and the three priorities for the day, each linked to its source record.</p></div>
+  <div class="card"><h3>Risk alerts</h3><p class="muted">Cost codes running ahead of progress and activities likely to slip, with thresholds you set per project.</p></div>
+  <div class="card"><h3>Document matching</h3><p class="muted">Invoices read and matched against POs and GRNs, so finance reviews only mismatches, duplicates and new vendors.</p></div>
+ </div>
+ <p class="small" style="margin-top:-3mm">AI suggestions are reviewed by the responsible team. AI never makes commercial, safety or project decisions on its own.</p>
+ <p class="ey" style="margin-top:8mm">Solutions</p>
+ <h2>Set up the way your business runs.</h2>
+ <div class="grid2">
+  <div class="card"><h3>By contractor type</h3><ul class="ck"><li><b>General contractors:</b> margin across packages and subcontractors</li><li><b>MEP:</b> long-lead equipment, installation and certification</li><li><b>Fit-out:</b> bill completed rooms and price every change</li><li><b>Infrastructure:</b> chainage progress, plant and permits</li><li><b>EPC:</b> engineering, procurement and construction in one schedule</li><li><b>Specialty:</b> faster certification as a subcontractor</li></ul></div>
+  <div class="card"><h3>By role</h3><ul class="ck"><li><b>Directors:</b> portfolio margin and the funding gap</li><li><b>Project managers:</b> look-ahead and blockers</li><li><b>Commercial &amp; QS:</b> variations, IPCs and certification</li><li><b>Procurement:</b> quotes, POs and late suppliers</li><li><b>Finance:</b> cash forecast and invoice exceptions</li><li><b>Site teams:</b> offline daily reports and GRNs</li></ul></div>
+ </div>
+ <p style="margin-top:5mm">Find yours: <a href="{{BASE}}solutions.html?{{UTM}}">solutions by contractor type, role and challenge</a> &middot; <a href="{{BASE}}construction-erp-use-cases.html?{{UTM}}">20 use cases</a></p>
+ <div class="ft"><span>DATUM by SoluLab</span><span>5</span></div>
+</section>
+
+<!-- 6 Delivery record -->
+<section class="pg">
+ <p class="ey">Delivery record</p>
+ <h2>Built on published SoluLab projects.</h2>
+ <p class="lead">DATUM packages patterns from three SoluLab projects. Each is labelled with its status. They are SoluLab projects, not DATUM deployments.</p>
+ <div class="cs"><img src="../../assets/img/home/cs-kec.jpg" alt=""><div><span class="tag g">Client deployment &middot; KEC International</span><h3 style="margin-top:2mm">KEC TrackPlanner: field operations for railway electrification</h3><p class="muted">An offline-first field platform for material readiness, labour booking, SAP-linked material issue and truck tracking across remote sites.</p>
+  <div class="met"><div><b>40%</b><span>faster block-hour readiness</span></div><div><b>90%</b><span>accuracy in material matching</span></div><div><b>98%</b><span>offline support in the field</span></div></div><p class="small">Results as published by SoluLab in the KEC TrackPlanner case study.</p></div></div>
+ <div class="cs"><img src="../../assets/img/home/cs-buildflow.jpg" alt=""><div><span class="tag b">Solution showcase</span><h3 style="margin-top:2mm">BuildFlow: construction procurement and RA billing</h3><p class="muted">BOQ to indent, PO, GRN, measurement, RA bill and payment, with an approval engine and audit trail. Published as a solution showcase; it does not name a client or publish results.</p></div></div>
+ <div class="cs"><img src="../../assets/img/home/cs-invoice.jpg" alt=""><div><span class="tag">Validation targets, not results</span><h3 style="margin-top:2mm">AI invoice reconciliation</h3><p class="muted">Document extraction, 2-, 3- and 4-way matching and duplicate detection for an enterprise finance team (not a construction company). A rules engine makes the financial decisions.</p><div class="met"><div><b>99.5%</b><span>reconciliation accuracy (target)</span></div><div><b>50%</b><span>cycle-time reduction (target)</span></div></div><p class="small">Validation targets agreed with the client, as stated in the published case study. Not reported outcomes.</p></div></div>
+ <p>Details: <a href="{{BASE}}construction-erp-case-studies.html?{{UTM}}">case studies</a></p>
+ <div class="ft"><span>DATUM by SoluLab</span><span>6</span></div>
+</section>
+
+<!-- 7 Implementation -->
+<section class="pg">
+ <p class="ey">Implementation</p>
+ <h2>Start small. Prove value. Scale.</h2>
+ <p class="lead">An open-source ERPNext core configured for construction, so you pay for your workflows, not for rebuilding an ERP.</p>
+ <div class="phase"><div><b>01 Discovery</b><span>Map your sites, commercial processes and current systems.</span></div><div><b>02 Pilot</b><span>Prove one high-impact workflow on live project data, with success measures agreed up front.</span></div><div><b>03 Roll out</b><span>Configure the approved modules, test integrations and train your teams.</span></div><div><b>04 Expand</b><span>Measure adoption and add projects, modules and entities.</span></div></div>
+ <h3>Ways to engage</h3>
+ <div class="grid2" style="margin-bottom:6mm">
+  <div class="card"><b>Readiness sprint</b><p class="muted" style="margin:1mm 0 0">2-6 weeks: workflow mapping, data review, roadmap and a board-ready business case.</p></div>
+  <div class="card"><b>Pilot workflow</b><p class="muted" style="margin:1mm 0 0">One module or workflow on one live project, with a go / no-go review.</p></div>
+  <div class="card"><b>Core ERP rollout</b><p class="muted" style="margin:1mm 0 0">3-5 priority modules, finance integration, migration of open projects and the mobile site app.</p></div>
+  <div class="card"><b>Enterprise platform</b><p class="muted" style="margin:1mm 0 0">All ten modules across entities and countries, with multiple integrations.</p></div>
+ </div>
+ <p class="small">Planning ranges are on the <a href="{{BASE}}pricing.html?{{UTM}}">pricing &amp; engagement</a> page. Final pricing is confirmed after discovery. The demo is free; the readiness sprint is a paid engagement.</p>
+ <h3 style="margin-top:6mm">Security and hosting</h3>
+ <ul class="ck"><li>Role-based access and approval limits, with a full audit trail of changes</li><li>Hosting in SoluLab-managed cloud, your own cloud tenant or on-premise</li><li>Your data stays yours, with export in standard formats</li></ul>
+ <p>More: <a href="{{BASE}}security.html?{{UTM}}">security &amp; trust</a> &middot; <a href="{{BASE}}faq.html?{{UTM}}">FAQs</a></p>
+ <div class="ft"><span>DATUM by SoluLab</span><span>7</span></div>
+</section>
+
+<!-- 8 Next step -->
+<section class="pg">
+ <p class="ey">Next step</p>
+ <h2>Discover where your construction projects are losing money.</h2>
+ <div class="cta"><p style="font-size:13pt">In a personalized 30-minute session, our construction ERP specialists will help you identify project margin risks, site bottlenecks, procurement inefficiencies and cash-flow improvement opportunities.</p>
+  <a class="btn" href="{{BASE}}book-a-demo.html?{{UTM}}">Book a Demo &rarr;</a></div>
+ <div class="lk">
+  <a href="{{BASE}}roi-calculator.html?{{UTM}}">ROI calculator<span>Annual benefit, payback and a three-year case in your currency</span></a>
+  <a href="{{BASE}}readiness-assessment.html?{{UTM}}">Readiness assessment<span>Ten questions, a score by area and three priorities</span></a>
+  <a href="{{BASE}}interactive-demo.html?{{UTM}}">Interactive product tour<span>Click through the DATUM workspace yourself</span></a>
+  <a href="{{BASE}}construction-erp-use-cases.html?{{UTM}}">Use case library<span>20 workflows from tender to collected cash</span></a>
+ </div>
+ <div class="card" style="margin-top:8mm"><h3>Contact sales</h3><p style="margin:0"><a href="mailto:scaling@solulab.com">scaling@solulab.com</a> &middot; +1 424 404 9371 (US) &middot; +91 94270 26888 (India)</p><p class="muted" style="margin:1mm 0 0">SoluLab offices in the USA, India, Canada and Australia.</p></div>
+ <p class="small" style="margin-top:8mm">Case study results are as published by SoluLab, with their status shown. &copy; 2026 DATUM by SoluLab.</p>
+ <div class="ft"><span>DATUM by SoluLab &middot; {{BASE_SHORT}}</span><span>8</span></div>
+</section>
+</body></html>

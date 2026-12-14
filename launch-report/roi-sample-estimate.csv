@@ -1,0 +1,26 @@
+﻿DATUM construction ERP business case,2026-12-14,AED
+
+Assumption,Value
+Annual project revenue,100000000
+Cost overrun reduction %,0.75
+Material cost improvement %,0.7
+"Admin, billing and financing savings per year",300000
+Working capital release % (one-time),3.7
+Implementation investment,200000
+Recurring cost per year,60000
+
+,Year 1,Year 2,Year 3
+Realisation %,40,80,100
+Benefit,700000,1400000,1750000
+Recurring cost,-60000,-60000,-60000
+Implementation,-200000,0,0
+Net benefit,440000,1340000,1690000
+Cumulative,440000,1780000,3470000
+
+Annual net benefit at full realisation,1690000
+3-year net benefit,3470000
+3-year ROI %,913
+Payback,4 months
+"Working capital release (one-time, not in benefit)",3700000
+
+"Scenario values are illustrative assumptions, not benchmarks."

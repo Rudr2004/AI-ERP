@@ -80,3 +80,20 @@ If sending fails, the form shows a fallback email link that already points to sc
 
 `assets/img/uc/uc-01.jpg` to `uc-20.jpg` are free photos from Unsplash (Unsplash License: free for commercial use, no attribution required). Each is cropped to 1200x480 (5:2), the exact shape of the card header, so the browser does not trim them. Source photo IDs, in card order:
 1603901622056-0a5bee231395, 1772588627373-729b0f47e5bb, 1504307651254-35680f356dfd, 1757436382135-5cb8e5cbcda5, 1761227447538-f4e1ec0a9df6, 1775049525334-6a797b803823, 1758518730327-98070967caab, 1784644579477-3fa2b0af8ac2, 1758979658225-c833408a2e0b, 1586528116311-ad8dd3c8310d, 1768677903496-becc4be07258, 1778074762022-c33cc42f79ae, 1541888946425-d81bb19240f5, 1764422743505-97c9ea0e43f2, 1621905251189-08b45d6a269e, 1721244654392-9c912a6eb236, 1450101499163-c8848c66ca85, 1788773516953-7f55bb58775a, 1454165804606-c3d57bc86b40, 1551288049-bebda4e38f71 (view any at https://unsplash.com/photos/<id>).
+
+## Official domain: datum.solulab.com/construction (requirement 21)
+
+The pages already carry canonical, Open Graph and sitemap URLs for `https://datum.solulab.com/construction/`.
+
+1. **DNS and routing:** point `datum.solulab.com` at the hosting project. If the site sits under `/construction/`, the parent project needs a rewrite to this project. Redirect `/construction` (no trailing slash) to `/construction/`. See `launch-report/outstanding-dependencies.md` §2 for a ready-made snippet.
+2. **Different final URL:** if the final URL is different, run `python -I launch-report/set-base-url.py https://your/final/url/`. Then rebuild the brochure with `python -I launch-report/brochure/build-brochure.py https://your/final/url/`.
+3. **Old Vercel address:** keep it live until the new address works. Then add the host redirect from the dependencies file to the old project. Query strings are kept, so UTMs survive.
+4. **After deploying:** run these against the live URL and keep the outputs with the release:
+   - `python -I launch-report/redirect-check.py https://live/url/`
+   - `python -I launch-report/qa-suite.py https://live/url/`
+   - `python -I launch-report/lighthouse/run-lighthouse.py https://live/url/`
+5. **Search Console:** submit `sitemap.xml` there.
+
+## Settings to fill in before campaigns (assets/config.js)
+
+`bookingCalendarUrl`, `ga4Id`, `clarityId` and `web3formsKey`. Each one is optional: the site works without it and never claims a booking that did not happen.

@@ -3,3 +3,7 @@ README.txt
 DEPLOY.md
 .gitattributes
 .gitignore
+launch-report
+
+# Original JPG photos (the site serves the WebP versions; the brochure build reads the JPGs locally)
+assets/img/**/*.jpg
